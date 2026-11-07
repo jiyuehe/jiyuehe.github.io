@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="components/style.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<script src="components/header.js" type="text/javascript"></script>
+<script src="components/navigation.js" type="text/javascript"></script>
+<script src="components/footer.js" type="text/javascript"></script>
+<link rel="icon" type="image/x-icon" href="./assets/misc/icon.png">
+
+<header-component></header-component>
+
+<body>
+<navigation-component></navigation-component>
+
+<table>
+    <tr>
+        <td width="1000">
+          <hr>
+          <br />
+          <h3 style="text-align: center; font-weight:normal;">Automatic Mesh Processing</h3>
+        </td>
+      </tr>
+
+    <tr>
+        <td>
+            <h3 style="font-weight:normal; color: #00b7ff;">Overview of the Process</h3>
+
+            <p>Preparing patient-derived atrial meshes for arrhythmia simulations often requires extensive manual editing. An automated pipeline linking anatomical preparation to simulation could facilitate computational studies across diverse patient anatomies.</p> 
+            
+            <div style="text-align: center;">
+                <img src="assets/mesh_processing/mesh_processing_1.png" style="width: 90%;">
+            </div>
+
+            <h3 style="font-weight:normal; color: #00b7ff;">Methods</h3>
+
+            <p>The pipeline integrated mesh correction and refinement, pulmonary vein and mitral valve cutting with several automated mesh-processing algorithms. It was applied to 115 patient-derived 3D left atrial triangular meshes. Processed meshes were used with a custom-developed toolset comprising algorithms for the automated induction of a diverse set of rhythms, simulator, and activation movie player, which can produce sinus rhythm, focal tachycardia, macro-reentrant flutter, and atrial fibrillation simulations.</p>
+
+            <div style="text-align: center;">
+                <img src="assets/mesh_processing/mesh_processing_2.png" style="width: 90%;">
+            </div>
+        </td>
+    </tr>
+</table>
+
+<footer-component></footer-component>
+</body>
+</html>

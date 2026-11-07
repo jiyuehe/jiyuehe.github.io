@@ -171,6 +171,20 @@
       <p>I developed a comprehensive framework for processing clinical data and detecting arrhythmia sources to assist atrial fibrillation ablation. Clinical data, including 3D atrial meshes, catheter locations, and electrograms, were first processed to correct mesh defects, standardize triangle sizes, and allow removal of pulmonary veins or other regions of interest. Electrograms were denoised using a QRS removal algorithm that preserves atrial activations, followed by an automated activation timing detection algorithm based on template matching and cross-correlation. I then generated electroanatomical maps, including voltage, local activation time, conduction velocity, and phase singularity maps. These maps visualize scar regions, activation patterns, and arrhythmia sources, guiding ablation. My system enables multi-feature integration to increase confidence in source identification. An interactive user interface allows exploration of the maps, supporting clinical decision-making during ablation procedures.</p>
     </td>
   </tr>
+
+  <!-- Automatic Mesh Processing -->
+  <tr>
+    <td width="1000" colspan="2">
+      <h3 style="text-align: center; font-weight:normal;"><u><a href="automatic_mesh_processing.html" target="_blank">Clinical Data Processing and Arrhythmia Source Detection</a></u></h3>
+    </td>
+  </tr>
+  <tr>  
+    <td width="1000" colspan="2">
+      <img src="./assets/mesh_processing/mesh_processing_0.png"  class="wrap-image"/>
+
+      <p>Preparing patient-derived atrial meshes for arrhythmia simulations often requires extensive manual editing. An automated pipeline linking anatomical preparation to simulation could facilitate computational studies across diverse patient anatomies. This automated pipeline enables rapid preparation of patient-derived atrial meshes for arrhythmia simulations with limited manual intervention. And facilitates the generation of large training datasets for deep learning.</p>
+    </td>
+  </tr>  
 </table>
 
 <footer-component></footer-component>
