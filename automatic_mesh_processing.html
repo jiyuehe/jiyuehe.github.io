@@ -1,42 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
-<link rel="stylesheet" href="components/style.css"/>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<script src="components/header.js" type="text/javascript"></script>
-<script src="components/navigation.js" type="text/javascript"></script>
-<script src="components/footer.js" type="text/javascript"></script>
-<link rel="icon" type="image/x-icon" href="./assets/misc/icon.png">
-
-<header-component></header-component>
-
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automated Atrial Mesh Processing for Heart Simulations | Jiyue He</title>
+  <meta name="description" content="Jiyue He describes an automated method for repairing and refining 115 patient-derived left atrial meshes for arrhythmia simulations.">
+  <link rel="canonical" href="https://jiyuehe.github.io/automatic_mesh_processing.html">
+  <link rel="icon" type="image/png" href="assets/misc/icon.png">
+  <link rel="stylesheet" href="components/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="components/navigation.js" defer></script>
+  <script src="components/footer.js" defer></script>
+</head>
 <body>
-<navigation-component></navigation-component>
+<navigation-component><a href="./">Jiyue He</a></navigation-component>
 
 <table>
     <tr>
         <td width="1000">
           <hr>
           <br />
-          <h3 style="text-align: center; font-weight:normal;">Automatic Mesh Processing</h3>
+          <h1>Automatic Atrial Mesh Processing</h1>
         </td>
       </tr>
 
     <tr>
         <td>
-            <h3 style="font-weight:normal; color: #00b7ff;">Overview of the Process</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Overview of the Process</h2>
 
             <p>Preparing patient-derived atrial meshes for arrhythmia simulations often requires extensive manual editing. An automated pipeline linking anatomical preparation to simulation could facilitate computational studies across diverse patient anatomies.</p> 
             
             <div style="text-align: center;">
-                <img src="assets/mesh_processing/mesh_processing_1.png" style="width: 90%;">
+                <img src="assets/mesh_processing/mesh_processing_1.png" style="width: 90%;" alt="Atrial mesh processing steps from the original geometry to an activation simulation" width="2084" height="786">
             </div>
 
-            <h3 style="font-weight:normal; color: #00b7ff;">Methods</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Methods</h2>
 
             <p>The pipeline integrated mesh correction and refinement, pulmonary vein and mitral valve cutting with several automated mesh-processing algorithms. It was applied to 115 patient-derived 3D left atrial triangular meshes. Processed meshes were used with a custom-developed toolset comprising algorithms for the automated induction of a diverse set of rhythms, simulator, and activation movie player, which can produce sinus rhythm, focal tachycardia, macro-reentrant flutter, and atrial fibrillation simulations.</p>
 
             <div style="text-align: center;">
-                <img src="assets/mesh_processing/mesh_processing_2.png" style="width: 90%;">
+                <img src="assets/mesh_processing/mesh_processing_2.png" style="width: 90%;" alt="Cutting planes for automatically trimming the pulmonary veins and mitral valve" width="2536" height="1008" loading="lazy">
             </div>
         </td>
     </tr>

@@ -1,77 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
-<link rel="stylesheet" href="components/style.css"/>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<script src="components/header.js" type="text/javascript"></script>
-<script src="components/navigation.js" type="text/javascript"></script>
-<script src="components/footer.js" type="text/javascript"></script>
-<link rel="icon" type="image/x-icon" href="./assets/misc/icon.png">
-
-<header-component></header-component>
-
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patient-Specific Heart Modeling for Arrhythmia Ablation | Jiyue He</title>
+  <meta name="description" content="Jiyue He builds a digital twin of the left atrium using patient data and compares simulated activation times with clinical maps from 15 patient datasets.">
+  <link rel="canonical" href="https://jiyuehe.github.io/patient_specific_heart_modeling.html">
+  <link rel="icon" type="image/png" href="assets/misc/icon.png">
+  <link rel="stylesheet" href="components/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="components/navigation.js" defer></script>
+  <script src="components/footer.js" defer></script>
+</head>
 <body>
-<navigation-component></navigation-component>
+<navigation-component><a href="./">Jiyue He</a></navigation-component>
 
 <table>
     <tr>
         <td width="1000">
           <hr>
           <br />
-          <h3 style="text-align: center; font-weight:normal;">Patient-specific Digital Heart for Arrhythmia Ablation</h3>
+          <h1>Patient-specific Digital Heart for Arrhythmia Ablation</h1>
         </td>
       </tr>
 
     <tr>
         <td>
-            <h3 style="font-weight:normal; color: #00b7ff;">Overview of the Process</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Overview of the Process</h2>
 
             <p>The aim is to develop a digital twin of a patient's heart that can simulate its electrical activation behaviors, to assist physicians during atrial arrhythmia ablation surgeries.</p> 
             
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/heart_model_for_arrhythmia_ablation.jpg" style="width: 90%;">
+                <img src="assets/cyber_physical_systems_modeling/heart_model_for_arrhythmia_ablation.jpg" style="width: 90%;" alt="Clinical data and heart model equations used to simulate an atrial activation map" width="896" height="384">
             </div>
 
             <p>The process begins by extracting patient data to tune heart model parameters, followed by initiating arrhythmia according to patient data. Then the heart model equations are solved to simulate patient-specific arrhythmias.</p>
 
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/heart_modeling.PNG" style="width: 90%;">
+                <img src="assets/cyber_physical_systems_modeling/heart_modeling.PNG" style="width: 90%;" alt="Patient data, model parameters and simulated arrhythmia patterns" width="1835" height="575" loading="lazy">
             </div>
 
-            <h3 style="font-weight:normal; color: #00b7ff;">Heart Model Equations</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Heart Model Equations</h2>
 
             <p>The heart model equations calculate activation action potentials. Some parameters affect the shape of the action potential, while others affect activation propagation. These parameters are tuned locally. Each vertex of the mesh has its own set of parameter values.</p>
             
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/model_parameters.PNG" style="width: 80%;">
+                <img src="assets/cyber_physical_systems_modeling/model_parameters.PNG" style="width: 80%;" alt="Model parameters affecting action potential shape and propagation" width="1774" height="875" loading="lazy">
             </div>
 
             <p>To solve the heart model equations, the left atrium is spatially discretized by transforming the 3D triangular mesh into a set of Cartesian nodes. For each mesh vertex, Cartesian nodes are generated within a specified radius. Repeating this process for all vertices produces a distribution of Cartesian nodes that wraps around the mesh surface.</p>
             
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/create_nodes.PNG" style="width: 80%;">
+                <img src="assets/cyber_physical_systems_modeling/create_nodes.PNG" style="width: 80%;" alt="Cartesian nodes generated around the triangular surface mesh of the left atrium" width="1235" height="446" loading="lazy">
             </div>
 
             <p>The heart model equations are discretized in time using the explicit Euler method. With some initial values at time zero, the values for the next time step can be computed.</p>
             
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/discretize_time.PNG" style="width: 60%;">
+                <img src="assets/cyber_physical_systems_modeling/discretize_time.PNG" style="width: 60%;" alt="Time discretization of the heart model equations using the explicit Euler method" width="1059" height="576" loading="lazy">
             </div>
 
             <p>To compute the diffusion term, no-flux boundary conditions are applied. A 19-node stencil is used, where the action potential of the red node is diffused into its 18 neighbors according to the diffusion coefficient matrices.</p>
             
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/compute_diffusion_term.PNG" style="width: 90%;">
+                <img src="assets/cyber_physical_systems_modeling/compute_diffusion_term.PNG" style="width: 90%;" alt="Diffusion equations and the 19-node stencil for neighboring grid points" width="1729" height="836" loading="lazy">
             </div>
 
-            <h3 style="font-weight:normal; color: #00b7ff;">Examples of Arrhythmia Simulations</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Examples of Arrhythmia Simulations</h2>
 
             <p>Here are examples of arrhythmia simulations. Focal arrhythmia: Activation originates at an abnormal location. Rotor arrhythmia: Spiral waves cause irregular heartbeat. Zigzag propagation: Complex scar distributions create activation tunnels of various conduction velocities. Atrial fibrillation: Chaotic activation waves that have no organizations.</p>
             
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/arrhythmia_simulations.gif" style="width: 70%;">
+                <img src="assets/cyber_physical_systems_modeling/arrhythmia_simulations.gif" style="width: 70%;" alt="Simulations of focal and rotor arrhythmias, zigzag conduction and atrial fibrillation" width="552" height="379" loading="lazy">
             </div>
 
-            <h3 style="font-weight:normal; color: #00b7ff;">Diffusion Coefficient Tuning</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Diffusion Coefficient Tuning</h2>
 
             <p>The solution to the lack of fiber data is to compensate for it through diffusion coefficient tuning. Tuning is challenging: 1) Heart model is nonlinear. 2) Diffusion is influencing the neighbor nodes, not the immediate vicinities. 3) Sensitive to the initial guess values, adjustment steps, ending criteria, etc.</p>
             
@@ -80,33 +83,33 @@
             <p>To accelerate tuning, the relationship between conduction velocity and diffusion coefficient is exploited, reducing the number of iterations required to reach the optimum. Scar regions are accounted for in the process. In the figure below, scar regions are shown in red on the left, and the diffusion coefficient map is shown on the right, with red representing low conductivity. The red regions in both figures are almost identical, demonstrating accurate tuning.</p>
             
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/diffusion_tuning.PNG" style="width: 90%;">
+                <img src="assets/cyber_physical_systems_modeling/diffusion_tuning.PNG" style="width: 90%;" alt="Diffusion coefficient tuning and comparison of scar and low conductivity regions" width="1740" height="748" loading="lazy">
             </div>
             
-            <h3 style="font-weight:normal; color: #00b7ff;">Model Accuracy</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Model Accuracy</h2>
 
             <p>The model achieved high accuracy in simulating arrhythmias. Experiments were conducted on seven patients’ left atria. For focal arrhythmia, an activation time accuracy of 96% was achieved.</p>
             
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/focal_lat_map.PNG" style="width: 90%;">
+                <img src="assets/cyber_physical_systems_modeling/focal_lat_map.PNG" style="width: 90%;" alt="Local activation time maps and errors for simulated focal arrhythmias" width="1431" height="567" loading="lazy">
             </div>
             
             <p>For rotor arrhythmia, an activation time accuracy of 93% was achieved.</p>
             
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/rotor_lat_map.PNG" style="width: 90%;">
+                <img src="assets/cyber_physical_systems_modeling/rotor_lat_map.PNG" style="width: 90%;" alt="Local activation time maps and errors for simulated rotor arrhythmias" width="1431" height="582" loading="lazy">
             </div>
             
             <p>The model was further tested with 15 patient datasets to demonstrate the ability to reproduce patient arrhythmias accurately. The figures below show the results of 7 atrial tachycardia maps. An average activation time error of 10.97 ms was achieved, with an average correlation of 0.81.</p>
             
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/patient_sim_lat_maps_at.PNG" style="width: 90%;">
+                <img src="assets/cyber_physical_systems_modeling/patient_sim_lat_maps_at.PNG" style="width: 90%;" alt="Measured and simulated activation maps for seven atrial tachycardia cases" width="2023" height="573" loading="lazy">
             </div>
             
             <p>These are the results of 8 sinus rhythm maps. An average activation time error of 5.47 ms was achieved, with an average correlation of 0.95. Sinus rhythm maps are helpful: oftentimes, a patient comes into the operating room in sinus rhythm, or undergoes cardioversion into sinus rhythm, to acquire a voltage map for assisting pulmonary vein isolation.</p>
             
             <div style="text-align: center;">
-                <img src="assets/cyber_physical_systems_modeling/patient_sim_lat_maps_sr.PNG" style="width: 90%;">
+                <img src="assets/cyber_physical_systems_modeling/patient_sim_lat_maps_sr.PNG" style="width: 90%;" alt="Measured and simulated activation maps for eight sinus rhythm cases" width="1951" height="537" loading="lazy">
             </div>
         </td>
     </tr>

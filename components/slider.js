@@ -8,11 +8,12 @@ document.addEventListener('DOMContentLoaded', function() {
 
     function showImage(index) {
         const thumbnail = thumbnails[index];
-        const imgSrc = thumbnail.querySelector('img').src;
+        const image = thumbnail.querySelector('img');
         
         mainImg.style.opacity = '0';
         setTimeout(() => {
-            mainImg.src = imgSrc;
+            mainImg.src = image.src;
+            mainImg.alt = image.alt;
             mainImg.style.opacity = '1';
         }, 250);
 

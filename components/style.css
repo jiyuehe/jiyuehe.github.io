@@ -17,6 +17,36 @@ a:hover {
   text-decoration-color: #00b7ff;
 }
 
+h1 {
+  margin: 0 0 0.5em;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+h2 {
+  font-size: 1.17rem;
+  margin-block: 1em;
+}
+
+.section-title {
+  text-align: center;
+  font-weight: normal;
+}
+
+.profile-links {
+  text-align: center;
+}
+
+.profile-links a {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 /* table */
 table {
   margin-left: auto; 
@@ -90,7 +120,8 @@ p {
   background-color: #ddd;
 }
 
-.dropdown:hover .dropdown-content {
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
   display: block;
 }
 

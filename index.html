@@ -1,17 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
-<link rel="stylesheet" href="components/style.css"/>
-<link rel="stylesheet" href="components/slider.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<script src="components/header.js" type="text/javascript"></script>
-<script src="components/navigation.js" type="text/javascript"></script>
-<script src="components/footer.js" type="text/javascript"></script>
-<link rel="icon" type="image/x-icon" href="./assets/misc/icon.png">
-
-<header-component></header-component>
-
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiyue He, Ph.D. | AI Research</title>
+  <meta name="description" content="Jiyue He is a computer scientist at UCSF studying cardiac arrhythmias with patient-specific heart models, machine learning and clinical electrograms.">
+  <link rel="canonical" href="https://jiyuehe.github.io/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://jiyuehe.github.io/",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Jiyue He",
+      "alternateName": "Jay",
+      "honorificSuffix": "Ph.D.",
+      "url": "https://jiyuehe.github.io/",
+      "image": "https://jiyuehe.github.io/assets/misc/profile_round.jpg",
+      "jobTitle": "Computer Scientist",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of California, San Francisco"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Pennsylvania"
+      }
+    }
+  }
+  </script>
+  <link rel="icon" type="image/png" href="assets/misc/icon.png">
+  <link rel="stylesheet" href="components/style.css">
+  <link rel="stylesheet" href="components/slider.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="components/navigation.js" defer></script>
+  <script src="components/footer.js" defer></script>
+</head>
 <body>
-<navigation-component></navigation-component>
+<navigation-component><a href="./">Jiyue He</a></navigation-component>
 
 <!-- Image Slider -->
 <table>
@@ -25,39 +52,39 @@
       <td colspan="2">
         <div class="slider-container">
           <div class="main-image">
-              <img id="mainImg" src="/assets/slider/heart_modeling.png">
+              <img id="mainImg" src="/assets/slider/heart_modeling.png" alt="Clinical mapping and computational modeling of electrical activation in the heart" width="1000" height="430" fetchpriority="high">
           </div>
 
           <div class="thumbnails" id="thumbnails">
               <div class="thumbnail active" data-index="0">
-                  <img src="/assets/slider/heart_modeling.png">
+                  <img src="/assets/slider/heart_modeling.png" alt="Clinical mapping and computational modeling of electrical activation in the heart" width="1000" height="430">
               </div>
               <div class="thumbnail" data-index="1">
-                  <img src="/assets/slider/operating_room.png">
+                  <img src="/assets/slider/operating_room.png" alt="Mapping monitors and patient table in a catheter ablation operating room" width="1000" height="430">
               </div>
               <div class="thumbnail" data-index="2">
-                  <img src="/assets/slider/ablation.png">
+                  <img src="/assets/slider/ablation.png" alt="Catheter route to the left atrium and ablation sites on an electroanatomical map" width="1000" height="430">
               </div>
               <div class="thumbnail" data-index="3">
-                  <img src="/assets/slider/fiber_effect_experiment.png">
+                  <img src="/assets/slider/fiber_effect_experiment.png" alt="Atrial fiber patterns and activation maps for two simulated arrhythmias" width="1000" height="430">
               </div>
               <div class="thumbnail" data-index="4">
-                  <img src="/assets/slider/fiber_effect_explained.png">
+                  <img src="/assets/slider/fiber_effect_explained.png" alt="Fiber orientation on the inner and outer atrial walls and the angle between them" width="1000" height="430">
               </div>
               <div class="thumbnail" data-index="5">
-                  <img src="/assets/slider/patient_specific_modeling.png">
+                  <img src="/assets/slider/patient_specific_modeling.png" alt="Steps from patient electrograms and atrial geometry to arrhythmia simulations" width="1000" height="430">
               </div>
               <div class="thumbnail" data-index="6">
-                  <img src="/assets/slider/system_architecture.png">
+                  <img src="/assets/slider/system_architecture.png" alt="Architecture of the heart modeling system and its clinical data inputs" width="1000" height="430">
               </div>
               <div class="thumbnail" data-index="7">
-                  <img src="/assets/slider/ultrasound.png">
+                  <img src="/assets/slider/ultrasound.png" alt="Processing ultrasound images to reconstruct three-dimensional cardiac anatomy" width="1000" height="430">
               </div>
               <div class="thumbnail" data-index="8">
-                  <img src="/assets/slider/clinical_data_analysis.png">
+                  <img src="/assets/slider/clinical_data_analysis.png" alt="Clinical analysis software displaying atrial maps alongside electrograms" width="1000" height="430">
               </div>
               <div class="thumbnail" data-index="9">
-                  <img src="/assets/slider/activation_detection.png">
+                  <img src="/assets/slider/activation_detection.png" alt="Electrogram processing steps with detected activations marked by red arrows" width="1000" height="430">
               </div>
 
           </div>
@@ -70,16 +97,21 @@
 <table>
   <tr>
     <td colspan="2">
-      <h3 style="text-align: center; font-weight:normal;">Jiyue He, Ph.D.</h3>
+      <h1>Jiyue He, Ph.D.</h1>
       <p style="text-align: center;">Contact: jiyuehe@alumni.upenn.edu</p>
+      <p class="profile-links">
+        <a href="publications.html">Publications and presentations</a> ·
+        <a href="awards.html">Awards and patents</a> ·
+        <a href="more.html">Life outside research</a>
+      </p>
     </td>
   </tr>
 
   <tr>
     <td colspan="2" style="text-align: center;">
-      <img src="/assets/misc/profile_round.jpg" height="80px" style="margin-right: 30px;" alt="profile">
-      <img src="/assets/misc/ucsf_logo.png" height="60px" style="margin-right: 30px;" alt="UCSF Logo">
-      <img src="/assets/misc/upenn_logo.png" height="50px" alt="UPenn Logo">
+      <img src="/assets/misc/profile_round.jpg" style="margin-right: 30px;" alt="Jiyue He, Ph.D." width="80" height="80">
+      <img src="/assets/misc/ucsf_logo.png" style="margin-right: 30px;" alt="University of California, San Francisco" width="123" height="60">
+      <img src="/assets/misc/upenn_logo.png" alt="University of Pennsylvania" width="183" height="50">
     </td>
   </tr>
 
@@ -88,12 +120,12 @@
       <p>I am Jay. I am a Computer Scientist specializing in mathematical modeling, machine learning, algorithm development, and data analysis. I am currently a researcher at the University of California, San Francisco (<a href="https://en.wikipedia.org/wiki/University_of_California,_San_Francisco" target="_blank"><u>UCSF</u></a>), and earned my PhD from the University of Pennsylvania (<a href="https://en.wikipedia.org/wiki/University_of_Pennsylvania" target="_blank"><u>UPenn</u></a>), both of which are ranked among the top 10 universities globally. Programming languages I am proficient in: Python, C++, MATLAB, HTML, JavaScript, and CSS.</p> 
 
       <p style="text-align: center;">
-        <img src="/assets/misc/python.png" height="50px" style="margin-right: 30px;" alt="python">
-        <img src="/assets/misc/cpp.png" height="50px" style="margin-right: 30px;" alt="cpp">
-        <img src="/assets/misc/matlab.png" height="50px" style="margin-right: 30px;" alt="matlab">
-        <img src="/assets/misc/html.png" height="50px" style="margin-right: 30px;" alt="html">
-        <img src="/assets/misc/javascript.png" height="50px" style="margin-right: 30px;" alt="javascript">
-        <img src="/assets/misc/css.png" height="50px" alt="css">
+        <img src="/assets/misc/python.png" style="margin-right: 30px;" alt="Python" width="50" height="50">
+        <img src="/assets/misc/cpp.png" style="margin-right: 30px;" alt="C++" width="50" height="50">
+        <img src="/assets/misc/matlab.png" style="margin-right: 30px;" alt="MATLAB" width="50" height="50">
+        <img src="/assets/misc/html.png" style="margin-right: 30px;" alt="HTML" width="50" height="50">
+        <img src="/assets/misc/javascript.png" style="margin-right: 30px;" alt="JavaScript" width="50" height="50">
+        <img src="/assets/misc/css.png" alt="CSS" width="50" height="50">
       </p>
 
       <p>My recent research focuses on integrating electrical imaging technologies and intracardiac echocardiography with artificial intelligence to detect cardiac arrhythmia sources and characterize heart rhythm disorders. I have developed a Python heart simulator capable of reproducing patient-specific focal and rotor arrhythmias, as well as generating atrial fibrillation simulations. I am developing an electro-mechanical heart simulator written in C++ that models both electrical wave propagation and mechanical contractions.</p>
@@ -101,10 +133,10 @@
       <p>Several simulations are presented below. The first shows a fibrillation simulation on a slab, illustrating transmural dynamic differences. The second depicts a rotor arrhythmia in an idealized bi-ventricle model, where mechanical movements are simulated. The third presents atrial fibrillation in a patient-specific left atrium, accompanied by corresponding action potentials and electrograms shown on the right.</p>
 
       <p style="text-align: center;">
-        <img src="./assets/simulation/slab_fibrillation.gif" height="150px" style="margin-right: 20px;" alt="slab fibrillation movie">
-        <img src="./assets/simulation/electromechanical_bi_ventricle_rotor.gif" height="150px" style="margin-right: 20px;" alt="atrial fibrillation movie">
-        <img src="./assets/simulation/afib_movie.gif" height="150px" style="margin-right: 20px;" alt="atrial fibrillation movie">
-        <img src="./assets/simulation/afib_egm.png" height="150px" alt="atrial fibrillation movie">
+        <img src="./assets/simulation/slab_fibrillation.gif" style="margin-right: 20px;" alt="Fibrillation spreading through a simulated slab of cardiac tissue" width="204" height="150" loading="lazy">
+        <img src="./assets/simulation/electromechanical_bi_ventricle_rotor.gif" style="margin-right: 20px;" alt="Simulated rotor and mechanical contraction in a model of both ventricles" width="169" height="150" loading="lazy">
+        <img src="./assets/simulation/afib_movie.gif" style="margin-right: 20px;" alt="Simulated atrial fibrillation in a patient-specific left atrium" width="193" height="150" loading="lazy">
+        <img src="./assets/simulation/afib_egm.png" alt="Action potentials and electrograms from the atrial fibrillation simulation" width="225" height="150" loading="lazy">
       </p>
 
       <p>In addition, I analyze clinical data obtained from arrhythmia ablation procedures, which are minimally invasive surgeries. This allows me to apply methods developed in silico to real-world clinical settings to help improve procedural outcomes. Below are details of the research projects I have completed.</p>
@@ -117,12 +149,12 @@
   <!-- Atrial Fibrillation Ablation Challenges -->
   <tr>
     <td width="1000" colspan="2">
-      <h3 style="text-align: center; font-weight:normal;"><u><a href="atrial_fibrillation_challenges.html" target="_blank">Atrial Fibrillation Ablation Challenges</a></u></h3>
+      <h2 class="section-title"><u><a href="atrial_fibrillation_challenges.html" target="_blank">Atrial Fibrillation Ablation Challenges</a></u></h2>
     </td>
   </tr>
   <tr>  
     <td width="1000" colspan="2">
-      <img src="./assets/atrial_fibrillation_challenges/feature.png" class="wrap-image"/>
+      <img src="./assets/atrial_fibrillation_challenges/feature.png" class="wrap-image" alt="Irregular electrical activation in the atria" width="350" height="339" loading="lazy">
 
       <p>Atrial fibrillation is a common and potentially fatal cardiac arrhythmia affecting millions worldwide. It is characterized by irregular heart activations that lead to inefficient blood flow. Catheter ablation, a minimally invasive treatment, restores normal rhythm by destroying diseased cardiac tissue under the guidance of 3D electroanatomical mapping systems. However, the ablation procedure faces significant challenges: mapping data are often temporally asynchronous and spatially non-uniform; signal artifacts and interpolation errors can distort activation maps; and identifying arrhythmia sources is complex, requiring careful investigation of voltage thresholds, time windows, and activation tracking. These factors contribute to a high recurrence rates which is around 45% within a year.Therefore, there is a need for more accurate and robust ablation guidance systems.</p>
     </td>
@@ -131,14 +163,12 @@
   <!-- Patient-specific Digital Heart for Arrhythmia Ablation -->
   <tr>
     <td width="1000" colspan="2">
-      <h3 style="text-align: center; font-weight:normal;"><u><a href="patient_specific_heart_modeling.html" target="_blank">Patient-specific Digital Heart for Arrhythmia Ablation</a></u></h3>
+      <h2 class="section-title"><u><a href="patient_specific_heart_modeling.html" target="_blank">Patient-specific Digital Heart for Arrhythmia Ablation</a></u></h2>
     </td>
   </tr>
-  <tr>  
-
   <tr>
     <td width="1000" colspan="2">
-      <img src="./assets/cyber_physical_systems_modeling/feature.PNG"  class="wrap-image"/>
+      <img src="./assets/cyber_physical_systems_modeling/feature.PNG" class="wrap-image" alt="Heart model equations and their effects on the action potential" width="929" height="875" loading="lazy">
 
       <p>I developed a patient-specific computational heart model to simulate electrical activation patterns and assist physicians during atrial arrhythmia ablation procedures. The framework constructs a digital twin of the patient’s left atrium by extracting clinical data to tune model parameters and simulate the arrhythmias. The heart model is spatially discretized using a 3D mesh-to-Cartesian transformation and temporally discretized via the explicit Euler method, incorporating no-flux boundary conditions. To address the absence of fiber orientation data, diffusion coefficients are locally tuned through an iterative process that minimizes discrepancies between simulated and patient activation times. This tuning approach effectively captures scar regions and conduction heterogeneity. Validation on 15 patient datasets demonstrated high accuracy. These results indicate that the patient-specific digital heart can accurately reproduce arrhythmic behavior, providing a promising foundation for improving ablation planning and guidance.</p>
     </td>
@@ -147,12 +177,12 @@
   <!-- Myocardial Fiber Effects on Arrhythmia Patterns -->
   <tr>
     <td width="1000" colspan="2">
-      <h3 style="text-align: center; font-weight:normal;"><u><a href="fiber_effect.html" target="_blank">Myocardial Fiber Effects on Arrhythmia Patterns</a></u></h3>
+      <h2 class="section-title"><u><a href="fiber_effect.html" target="_blank">Myocardial Fiber Effects on Arrhythmia Patterns</a></u></h2>
     </td>
   </tr>
   <tr>  
     <td width="1000" colspan="2">
-      <img src="./assets/fiber_effect/feature.PNG"  class="wrap-image"/>
+      <img src="./assets/fiber_effect/feature.PNG" class="wrap-image" alt="Map of fiber angle differences across the left atrium" width="382" height="313" loading="lazy">
 
       <p>I investigated the influence of myocardial fiber orientation on electrical activation patterns. Since clinical ablation systems do not provide myocardial fiber data, I explored methods to compensate for this limitation without requiring additional imaging or procedures. Initial experiments on slab tissue models examined 50 scenarios with varying fiber angles and activation directions, revealing that conduction velocity is more sensitive when endocardial and epicardial fiber orientations are aligned and when the thickness ratio between these layers is imbalanced. To evaluate whether these findings extend to the left atrium, I utilized an ex-vivo fiber database, registering fiber datasets from seven atria onto a common atrial geometry and simulating identical arrhythmias. The results showed that, while global activation patterns were largely preserved across different fiber configurations, fibers produced notable local effects. However, due to the complex and heterogeneous fiber organization in the atrium, these local effects canceled out globally. This cancellation effect suggests that patient-specific fiber orientation has limited impact on overall activation timing, supporting the feasibility of accurate digital heart simulations even without direct fiber data.</p>
     </td>
@@ -161,12 +191,12 @@
   <!-- Clinical Data Processing and Arrhythmia Source Detection -->
   <tr>
     <td width="1000" colspan="2">
-      <h3 style="text-align: center; font-weight:normal;"><u><a href="clinical_processing_arrhythmia_detection.html" target="_blank">Clinical Data Processing and Arrhythmia Source Detection</a></u></h3>
+      <h2 class="section-title"><u><a href="clinical_processing_arrhythmia_detection.html" target="_blank">Clinical Data Processing and Arrhythmia Source Detection</a></u></h2>
     </td>
   </tr>
   <tr>  
     <td width="1000" colspan="2">
-      <img src="./assets/clinical_data_processing/clinical_data_processing.png"  class="wrap-image"/>
+      <img src="./assets/clinical_data_processing/clinical_data_processing.png" class="wrap-image" alt="Electrogram traces with detected activation times" width="980" height="735" loading="lazy">
 
       <p>I developed a comprehensive framework for processing clinical data and detecting arrhythmia sources to assist atrial fibrillation ablation. Clinical data, including 3D atrial meshes, catheter locations, and electrograms, were first processed to correct mesh defects, standardize triangle sizes, and allow removal of pulmonary veins or other regions of interest. Electrograms were denoised using a QRS removal algorithm that preserves atrial activations, followed by an automated activation timing detection algorithm based on template matching and cross-correlation. I then generated electroanatomical maps, including voltage, local activation time, conduction velocity, and phase singularity maps. These maps visualize scar regions, activation patterns, and arrhythmia sources, guiding ablation. My system enables multi-feature integration to increase confidence in source identification. An interactive user interface allows exploration of the maps, supporting clinical decision-making during ablation procedures.</p>
     </td>
@@ -175,12 +205,12 @@
   <!-- Automatic Mesh Processing -->
   <tr>
     <td width="1000" colspan="2">
-      <h3 style="text-align: center; font-weight:normal;"><u><a href="automatic_mesh_processing.html" target="_blank">Clinical Data Processing and Arrhythmia Source Detection</a></u></h3>
+      <h2 class="section-title"><u><a href="automatic_mesh_processing.html" target="_blank">Automatic Atrial Mesh Processing</a></u></h2>
     </td>
   </tr>
   <tr>  
     <td width="1000" colspan="2">
-      <img src="./assets/mesh_processing/mesh_processing_0.png"  class="wrap-image"/>
+      <img src="./assets/mesh_processing/mesh_processing_0.png" class="wrap-image" alt="Left atrial mesh with cutting planes at the pulmonary veins and mitral valve" width="981" height="782" loading="lazy">
 
       <p>Preparing patient-derived atrial meshes for arrhythmia simulations often requires extensive manual editing. An automated pipeline linking anatomical preparation to simulation could facilitate computational studies across diverse patient anatomies. This automated pipeline enables rapid preparation of patient-derived atrial meshes for arrhythmia simulations with limited manual intervention. And facilitates the generation of large training datasets for deep learning.</p>
     </td>

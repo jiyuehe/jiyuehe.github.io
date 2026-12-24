@@ -8,8 +8,8 @@ class Navigation extends HTMLElement {
     <table>
       <tr>
         <td>
-          <div class="navbar">
-            <a href="index.html">Home</a>
+          <nav class="navbar" aria-label="Main">
+            <a href="./">Home</a>
 
             <div class="dropdown">
               <button class="dropbtn">Projects
@@ -23,6 +23,8 @@ class Navigation extends HTMLElement {
                 <a href="fiber_effect.html">Myocardial Fiber Effects on Arrhythmia Patterns</a>
 
                 <a href="clinical_processing_arrhythmia_detection.html">Clinical Data Processing and Arrhythmia Source Detection</a>
+
+                <a href="automatic_mesh_processing.html">Automatic Atrial Mesh Processing</a>
               </div>
             </div> 
 
@@ -31,7 +33,7 @@ class Navigation extends HTMLElement {
             <a href="awards.html">Awards</a>
 
             <a href="more.html">More</a>
-          </div>
+          </nav>
         </td>
       </tr>
     </table>

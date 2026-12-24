@@ -1,50 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
-<link rel="stylesheet" href="components/style.css"/>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<script src="components/header.js" type="text/javascript"></script>
-<script src="components/navigation.js" type="text/javascript"></script>
-<script src="components/footer.js" type="text/javascript"></script>
-<link rel="icon" type="image/x-icon" href="./assets/misc/icon.png">
-
-<header-component></header-component>
-
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atrial Fibrillation Ablation Challenges | Jiyue He</title>
+  <meta name="description" content="Jiyue He explains how uneven sampling, catheter movement and noisy electrograms complicate the search for atrial fibrillation sources during ablation.">
+  <link rel="canonical" href="https://jiyuehe.github.io/atrial_fibrillation_challenges.html">
+  <link rel="icon" type="image/png" href="assets/misc/icon.png">
+  <link rel="stylesheet" href="components/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="components/navigation.js" defer></script>
+  <script src="components/footer.js" defer></script>
+</head>
 <body>
-<navigation-component></navigation-component>
+<navigation-component><a href="./">Jiyue He</a></navigation-component>
 
 <table>
     <tr>
         <td width="1000">
           <hr>
           <br />
-          <h3 style="text-align: center; font-weight:normal;">Atrial Fibrillation Ablation Challenges</h3>
+          <h1>Atrial Fibrillation Ablation Challenges</h1>
         </td>
     </tr>
 
     <tr>
         <td>
-            <h3 style="font-weight:normal; color: #00b7ff;">What is Atrial Fibrillation</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">What is Atrial Fibrillation</h2>
 
             <p>A healthy heart has a regular sequence of activations, while a diseased heart has irregular activations, which leads to insufficient plumbing of blood. In the United States, it is estimated that 12 million people will have atrial fibrillation in 2030. It contributes to about 160 thousand deaths each year. Symptoms include fast heartbeat, chest pain, dizziness, shortness of breath, and other related issues.</p>
                 
             <p>Catheter ablation is a minimally invasive surgery in which catheters are inserted into the left atrium for mapping and ablation. The tip of the ablation catheter can generate heat to kill diseased cells and restore normal activation.</p>
 
             <div style="text-align: center;">
-                <img src="assets/atrial_fibrillation_challenges/afib.png" style="width: 60%;">
+                <img src="assets/atrial_fibrillation_challenges/afib.png" style="width: 60%;" alt="Regular and irregular heart activation patterns alongside an ablation catheter" width="1086" height="445">
             </div>
 
-            <h3 style="font-weight:normal; color: #00b7ff;">Operating Room</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Operating Room</h2>
 
             <p>Photos of the catheter ablation operating room show the patient table behind the glass where the physician operates the procedure. Technicians work with the physician via the mapping system. The mapping system displays spatial and temporal data to help the physician find arrhythmia source locations.</p>
 
             <div style="text-align: center;">
-                <img src="assets/atrial_fibrillation_challenges/operating_room.PNG" style="width: 90%;">
+                <img src="assets/atrial_fibrillation_challenges/operating_room.PNG" style="width: 90%;" alt="Patient table, catheter mapping monitors and electrogram displays in the operating room" width="1407" height="634" loading="lazy">
             </div>
 
             <p>Catheters are passed through a vein to reach the heart and may be inserted in the groin, shoulder, or neck. The 3D mapping system takes in electrograms from the catheters and creates colored maps to help the physician pinpoint abnormal tissue. As illustrated in the figure below, ablations can create a line of block to abnormal activations from the pulmonary veins, and clusters of ablations can stop abnormal activations from a focal source.</p>
 
             <div style="text-align: center;">
-                <img src="assets/atrial_fibrillation_challenges/ablations.JPG" style="width: 90%;">
+                <img src="assets/atrial_fibrillation_challenges/ablations.JPG" style="width: 90%;" alt="Catheter placement and ablation sites around the pulmonary veins and a focal source" width="1729" height="673" loading="lazy">
             </div>
 
             <p>A typical ablation procedure runs for 3 to 6 hours. The first 1 to 2 hours involve preparation: the patient receives sedation anesthesia while the physician, nurses, and technicians prepare hardware and software. Catheters are then inserted into the left atrium, and an initial map is acquired, usually a voltage map displaying scar tissue locations. Based on scar tissue locations, standard ablations such as pulmonary vein isolation are performed first, taking 1 to 2 hours.</p>
@@ -52,57 +55,57 @@
             <p>If arrhythmia persists, additional ablations are performed in a back-and-forth sequence of ablation and mapping until arrhythmia can no longer be induced. This step may take several hours. At the end of the procedure, catheters are removed, and nurses clean the operating room, which takes about an hour.</p>
 
             <div style="text-align: center;">
-                <img src="assets/atrial_fibrillation_challenges/ablation_procedure.PNG" style="width: 90%;">
+                <img src="assets/atrial_fibrillation_challenges/ablation_procedure.PNG" style="width: 90%;" alt="Timeline of preparation, mapping, ablation and cleanup" width="1558" height="313" loading="lazy">
             </div>
 
-            <h3 style="font-weight:normal; color: #00b7ff;">Data Sampling Issues</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Data Sampling Issues</h2>
 
             <p>Atrial arrhythmia ablation is challenging, with arrhythmia recurrence within 12 months around 45 percent. One challenge is data sampling. A map usually consists of 2,000 electrode samples. Sampling is temporally asynchronous, as maps are collected region by region while the rhythm can change during the 10 to 20 minutes of mapping. Samples are also spatially non-uniform because maneuvering and maintaining catheter stability is technically difficult, resulting in overlapping or disjoint regions.</p>
 
             <div style="text-align: center;">
-                <img src="assets/atrial_fibrillation_challenges/recording_segment.PNG" style="width: 90%;">
+                <img src="assets/atrial_fibrillation_challenges/recording_segment.PNG" style="width: 90%;" alt="Electrode samples collected in separate regions of the left atrium" width="1599" height="294" loading="lazy">
             </div>
 
-            <h3 style="font-weight:normal; color: #00b7ff;">Catheter Issues</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Catheter Issues</h2>
 
             <p>Bad electrodes or poor electrode-tissue contact can complicate mapping. Figure (a) shows good catheter placement. Figure (b) shows twisted catheter splines, which can cause electrode collisions and noise. Figure (c) shows spatially stable catheter position, while Figure (d) shows spatially unstable catheter position. Unstable positions make electrogram recordings unreliable, as signals are no longer from the same location.</p>
 
             <div style="text-align: center;">
-                <img src="assets/atrial_fibrillation_challenges/catheter_problems.png" style="width: 90%;">
+                <img src="assets/atrial_fibrillation_challenges/catheter_problems.png" style="width: 90%;" alt="Catheter splines and recording sites under stable and unstable conditions" width="1863" height="312" loading="lazy">
             </div>
 
-            <h3 style="font-weight:normal; color: #00b7ff;">Electrogram Issues</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Electrogram Issues</h2>
 
             <p>On a clean electrogram, activation timing is easy to detect. On a fractionated electrogram, multiple local activations are detected, making it difficult to reduce to a single activation time.</p>
 
             <div style="text-align: center;">
-                <img src="assets/atrial_fibrillation_challenges/fractionated_egm.PNG" style="width: 40%;">
+                <img src="assets/atrial_fibrillation_challenges/fractionated_egm.PNG" style="width: 40%;" alt="Clear and fractionated electrograms with candidate activation times marked" width="993" height="614" loading="lazy">
             </div>
 
             <p>Bipolar electrograms have a direction dependency problem. If the activation wave direction is parallel to the bipolar orientation, the electrode records a strong signal. If the direction is perpendicular, the signal is almost nonexistent.</p>
 
             <div style="text-align: center;">
-                <img src="assets/atrial_fibrillation_challenges/unipolar_bipolar.PNG" style="width: 60%;">
+                <img src="assets/atrial_fibrillation_challenges/unipolar_bipolar.PNG" style="width: 60%;" alt="Unipolar and bipolar recordings for two directions of wave propagation" width="1836" height="867" loading="lazy">
             </div>
 
             <p>Interpolation can introduce data outliers. Data interpolated from electrode points to the mesh can produce small erroneous areas, as shown in the yellow-circled region.</p>
 
             <div style="text-align: center;">
-                <img src="assets/atrial_fibrillation_challenges/interpolation_error.PNG" style="width: 30%;">
+                <img src="assets/atrial_fibrillation_challenges/interpolation_error.PNG" style="width: 30%;" alt="Circled interpolation errors on an atrial map" width="516" height="443" loading="lazy">
             </div>
 
             <p>Ventricle activation signals, such as QRS waves, can be large in atrial electrograms, making atrial activation detection difficult.</p>
 
             <div style="text-align: center;">
-                <img src="assets/atrial_fibrillation_challenges/qrs.PNG" style="width: 90%;">
+                <img src="assets/atrial_fibrillation_challenges/qrs.PNG" style="width: 90%;" alt="Atrial electrograms with ventricular QRS interference" width="1734" height="628" loading="lazy">
             </div>
 
-            <h3 style="font-weight:normal; color: #00b7ff;">Identifying Arrhythmia Sources</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Identifying Arrhythmia Sources</h2>
 
             <p>Identifying arrhythmia sources is difficult, with the main question being where to ablate. Voltage maps help visualize scar tissue distribution, but accuracy depends on correct voltage thresholds. Activation maps help identify focal sources, but require choosing the correct time window. Phase singularity tracking can detect rotor sources, but tracking rotor centers is not a trivial task. Multiple arrhythmia sources often appear simultaneously, perpetuating atrial fibrillation.</p>
 
             <div style="text-align: center;">
-                <img src="assets/atrial_fibrillation_challenges/difficulty_of_source_detection.PNG" style="width: 90%;">
+                <img src="assets/atrial_fibrillation_challenges/difficulty_of_source_detection.PNG" style="width: 90%;" alt="Voltage, activation time and phase maps used to investigate arrhythmia sources" width="1682" height="602" loading="lazy">
             </div>
         </td>
     </tr>

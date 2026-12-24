@@ -1,90 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
-<link rel="stylesheet" href="components/style.css"/>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<script src="components/header.js" type="text/javascript"></script>
-<script src="components/navigation.js" type="text/javascript"></script>
-<script src="components/footer.js" type="text/javascript"></script>
-<link rel="icon" type="image/x-icon" href="./assets/misc/icon.png">
-
-<header-component></header-component>
-
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Myocardial Fiber Effects on Arrhythmia Patterns | Jiyue He</title>
+  <meta name="description" content="How does fiber orientation affect electrical conduction in the left atrium? Jiyue He compares simulations using seven sets of myocardial fiber data.">
+  <link rel="canonical" href="https://jiyuehe.github.io/fiber_effect.html">
+  <link rel="icon" type="image/png" href="assets/misc/icon.png">
+  <link rel="stylesheet" href="components/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="components/navigation.js" defer></script>
+  <script src="components/footer.js" defer></script>
+</head>
 <body>
-<navigation-component></navigation-component>
+<navigation-component><a href="./">Jiyue He</a></navigation-component>
 
 <table>
     <tr>
         <td width="1000">
           <hr>
           <br />
-          <h3 style="text-align: center; font-weight:normal;">Myocardial Fiber Effects on Arrhythmia Patterns</h3>
+          <h1>Myocardial Fiber Effects on Arrhythmia Patterns</h1>
         </td>
       </tr>
 
     <tr>
         <td>
-            <h3 style="font-weight:normal; color: #00b7ff;">The Lack of Fiber Data</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">The Lack of Fiber Data</h2>
 
             <p>The heart model needs to be patient-specific. Therefore, clinical data are processed and fed into the heart model to tune its parameters. Clinical data can be transformed into the components of the heart model. However, one component is not available: the myocardial fiber orientations. Introducing new equipment or procedures to the current ablation system is undesirable. A method is needed to compensate for the lack of fiber data. To achieve this, it is necessary to first study the effects of fibers on activation patterns.</p>
 
             <div style="text-align: center;">
-                <img src="assets/fiber_effect/fiber_not_available.PNG" style="width: 70%;">
+                <img src="assets/fiber_effect/fiber_not_available.PNG" style="width: 70%;" alt="Clinical inputs for a heart model showing the missing fiber orientation data" width="955" height="634">
             </div>
             
-            <h3 style="font-weight:normal; color: #00b7ff;">Slab Tissue Experiments</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Slab Tissue Experiments</h2>
 
             <p>Experiments were conducted on slab tissue. The fiber angle between endocardium and epicardium was varied, and the activation wave direction was also altered, creating a total of fifty scenarios. The results show that fibers have a stronger effect on conduction velocity when endocardium and epicardium fiber orientations are the same.</p>
             
             <div style="text-align: center;">
-                <img src="assets/fiber_effect/angle_difference_vs_cv.PNG" style="width: 90%;">
+                <img src="assets/fiber_effect/angle_difference_vs_cv.PNG" style="width: 90%;" alt="Conduction velocity across different fiber angles and activation directions" width="1777" height="630" loading="lazy">
             </div>
             
             <p>It was also found that the thickness ratio between endocardium and epicardium can affect conduction velocity. As shown in these two sets of experiments, an imbalanced thickness ratio results in a difference in the activation wavefront locations.</p>
             
             <div style="text-align: center;">
-                <img src="assets/fiber_effect/thickness_ratio_vs_cv.PNG" style="width: 90%;">
+                <img src="assets/fiber_effect/thickness_ratio_vs_cv.PNG" style="width: 90%;" alt="Wavefront positions for different thickness ratios of the inner and outer tissue layers" width="1253" height="473" loading="lazy">
             </div>
             
             <p>The observations from the slab tissue experiments indicate that fiber orientations can have a significant effect on activation patterns. However, the left atrium differs from slab tissue. Fiber organization in the left atrium is much more complex. The question that arises is whether the observations from the slab experiments still hold true in the left atrium.</p>
             
-            <h3 style="font-weight:normal; color: #00b7ff;">Left Atrium Fiber Simulations</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">Left Atrium Fiber Simulations</h2>
 
             <p>To investigate fiber effects on activation patterns in the left atrium, an ex-vivo fiber database is utilized. Fiber data from seven different patients are registered onto the same left atrium, and the same set of arrhythmias is simulated to observe differences in activation patterns.</p>
             
             <div style="text-align: center;">
-                <img src="assets/fiber_effect/fiber_effect_experiments.PNG" style="width: 90%;">
+                <img src="assets/fiber_effect/fiber_effect_experiments.PNG" style="width: 90%;" alt="Different fiber patterns applied to the same atrial geometry for arrhythmia simulations" width="1385" height="624" loading="lazy">
             </div>
             
             <p>To register fiber data from one mesh to another, a non-rigid iterative closest point transformation is first applied to the mesh. As illustrated here, the magenta mesh is morphed into the shape of the blue mesh. A reference frame transformation is then applied to the fiber vectors.</p>
             
             <div style="text-align: center;">
-                <img src="assets/fiber_effect/fiber_registration.PNG" style="width: 90%;">
+                <img src="assets/fiber_effect/fiber_registration.PNG" style="width: 90%;" alt="Mesh registration and coordinate transformation of fiber vectors" width="1739" height="486" loading="lazy">
             </div>
             
             <p>The results of the arrhythmia simulations with different fibers are shown below. Figures in the same row represent the same arrhythmia, with differences only in the fiber data. The results indicate that fibers do not produce large differences in activation patterns. The average activation time difference is 7.8 ms, or 4.3 percent of the activation time range.</p>
             
             <div style="text-align: center;">
-                <img src="assets/fiber_effect/lat_maps_examples.PNG" style="width: 90%;">
+                <img src="assets/fiber_effect/lat_maps_examples.PNG" style="width: 90%;" alt="Activation maps for two arrhythmias simulated with seven fiber datasets" width="1366" height="501" loading="lazy">
             </div>
             
-            <h3 style="font-weight:normal; color: #00b7ff;">The Cancellation Effect</h3>
+            <h2 style="font-weight:normal; color: #00b7ff;">The Cancellation Effect</h2>
 
             <p>A closer look reveals that fibers do affect local activation patterns. When activation direction is perpendicular to fiber orientation, conduction is slower. When activation direction is parallel to fiber orientation, conduction is faster.</p>
             
             <div style="text-align: center;">
-                <img src="assets/fiber_effect/local_effect.PNG" style="width: 90%;">
+                <img src="assets/fiber_effect/local_effect.PNG" style="width: 90%;" alt="Local activation times compared with endocardial and epicardial fiber directions" width="1205" height="732" loading="lazy">
             </div>
             
             <p>However, the local effects of fibers do not accumulate. Fiber organization in the left atrium varies greatly. As shown in figure (c) below, for activation traveling along the red arrow, speed can increase and decrease, but the overall speed remains relatively unchanged. This phenomenon is called the cancellation effect.</p>
             
             <div style="text-align: center;">
-                <img src="assets/fiber_effect/cancellation_effect.PNG" style="width: 90%;">
+                <img src="assets/fiber_effect/cancellation_effect.PNG" style="width: 90%;" alt="Fiber orientations on both atrial surfaces and the angle difference between them" width="1241" height="404" loading="lazy">
             </div>
             
             <p>Figure (a) below shows a path from point A to point B. The conduction speed along this path increases and decreases due to different fiber organizations, but the average conduction speeds remain similar regardless of fiber organization differences.</p>
             
             <div style="text-align: center;">
-                <img src="assets/fiber_effect/cv.PNG" style="width: 60%;">
+                <img src="assets/fiber_effect/cv.PNG" style="width: 60%;" alt="Local and average conduction speeds along a path across the atrium" width="1011" height="876" loading="lazy">
             </div>
         </td>
     </tr>
